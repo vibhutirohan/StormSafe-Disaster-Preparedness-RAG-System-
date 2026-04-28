@@ -201,15 +201,4 @@ StormSafe is a course project and research prototype. It does not provide live e
 
 ## GitHub Submission Checklist
 
-Before submitting:
 
-- [ ] Add all code files.
-- [ ] Add the corpus or document how to recreate it.
-- [ ] Add `requirements.txt`.
-- [ ] Add `README.md`.
-- [ ] Add report PDF under `report/`.
-- [ ] Add slides under `slides/`.
-- [ ] Add model outputs and evaluation scores under `outputs/`.
-- [ ] Remove `.env`, API keys, Hugging Face tokens, model cache folders, and large temporary files.
-- [ ] Confirm the app runs with `streamlit run app.py`.
-- [ ] Push the project to a new GitHub repository.
