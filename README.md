@@ -199,6 +199,4 @@ Question 12 is intentionally out of scope. The correct behavior is to abstain an
 
 StormSafe is a course project and research prototype. It does not provide live emergency alerts, forecasts, medical diagnosis, legal eligibility decisions, or official evacuation orders. For real emergencies, users should call local emergency services and check official government/weather sources.
 
-## GitHub Submission Checklist
-
 
