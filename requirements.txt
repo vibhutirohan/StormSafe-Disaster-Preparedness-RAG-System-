@@ -1,0 +1,10 @@
+streamlit>=1.33.0
+sentence-transformers>=2.7.0
+numpy>=1.24.0
+pandas>=2.0.0
+scikit-learn>=1.3.0
+transformers>=4.40.0
+torch>=2.1.0
+accelerate>=0.29.0
+# FAISS is recommended for the report. If this fails on Windows, the code uses a NumPy fallback.
+faiss-cpu>=1.8.0

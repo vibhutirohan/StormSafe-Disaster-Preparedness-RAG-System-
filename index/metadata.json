@@ -1,0 +1,50 @@
+[
+  {
+    "chunk_id": "emergency_kit_000",
+    "source_file": "emergency_kit.txt",
+    "chunk_index": 0,
+    "text": "A basic emergency supply kit should include water, nonperishable food, a flashlight, extra batteries, a first aid kit, medications, copies of important documents, sanitation supplies, a battery-powered or hand-crank radio, phone chargers, cash, blankets, and supplies for pets or infants if needed. Families should store enough supplies for several days and should keep the kit in an accessible location. Important documents can include identification, insurance information, medical records, and emergency contacts."
+  },
+  {
+    "chunk_id": "evacuation_guide_000",
+    "source_file": "evacuation_guide.txt",
+    "chunk_index": 0,
+    "text": "Before an evacuation, families should know local evacuation routes, identify a safe destination, prepare a go-bag, and plan how to communicate if separated. People should follow instructions from local officials and leave early when evacuation orders are issued. Vehicles should be fueled when possible, and families should bring medications, important documents, chargers, water, food, and supplies for children, older adults, and pets."
+  },
+  {
+    "chunk_id": "extreme_heat_safety_000",
+    "source_file": "extreme_heat_safety.txt",
+    "chunk_index": 0,
+    "text": "During extreme heat, stay in air-conditioned buildings when possible, drink water regularly, wear lightweight clothing, avoid strenuous outdoor activity during the hottest part of the day, and check on older adults, children, outdoor workers, and people with health conditions. Heat exhaustion symptoms may include heavy sweating, weakness, dizziness, nausea, and headache. Heat stroke is a medical emergency and may involve confusion, loss of consciousness, and very high body temperature."
+  },
+  {
+    "chunk_id": "fema_disaster_assistance_000",
+    "source_file": "fema_disaster_assistance.txt",
+    "chunk_index": 0,
+    "text": "Disaster assistance may help eligible survivors with temporary housing, basic home repairs, personal property losses, medical or dental expenses, funeral expenses, transportation, and other serious disaster-related needs not covered by insurance. Survivors should document damage, keep receipts, contact their insurance provider, and follow official application instructions after a federal disaster declaration."
+  },
+  {
+    "chunk_id": "flood_safety_000",
+    "source_file": "flood_safety.txt",
+    "chunk_index": 0,
+    "text": "Floodwater can be dangerous and may contain debris, chemicals, sewage, or hidden electrical hazards. Never drive through flooded roads because water depth and road damage may be difficult to judge. Turn around when water covers the roadway. After a flood, avoid damaged buildings until authorities say they are safe, wear protective clothing during cleanup, discard contaminated food, and document damage for insurance or assistance."
+  },
+  {
+    "chunk_id": "hurricane_preparedness_000",
+    "source_file": "hurricane_preparedness.txt",
+    "chunk_index": 0,
+    "text": "Before a hurricane arrives, secure outdoor objects, prepare emergency supplies, charge phones, review evacuation routes, protect important documents, and follow local official instructions. If told to evacuate, leave promptly. If sheltering in place, stay away from windows and remain in an interior room. Monitor official updates through reliable emergency channels."
+  },
+  {
+    "chunk_id": "tornado_watch_warning_000",
+    "source_file": "tornado_watch_warning.txt",
+    "chunk_index": 0,
+    "text": "A tornado watch means tornadoes are possible in and near the watch area, so people should stay alert and be ready to act. A tornado warning means a tornado has been sighted or indicated by weather radar, and people should take shelter immediately. The safest shelter is a basement, storm cellar, or small interior room on the lowest level of a sturdy building, away from windows."
+  },
+  {
+    "chunk_id": "winter_storm_safety_000",
+    "source_file": "winter_storm_safety.txt",
+    "chunk_index": 0,
+    "text": "During winter storms, stay indoors when possible, dress in warm layers, avoid unnecessary travel, and keep emergency supplies available. Use generators and grills only outdoors and away from windows to prevent carbon monoxide poisoning. Never heat a home with a gas oven. Keep phones charged, monitor official updates, and check on neighbors who may need help."
+  }
+]

@@ -1,0 +1,286 @@
+question_id,question,model_name,model_id,retrieved_sources,answer,mode
+1,What is the difference between a tornado watch and a tornado warning?,Phi-3 Mini,microsoft/Phi-3-mini-4k-instruct,tornado_watch_warning.txt; hurricane_preparedness.txt; winter_storm_safety.txt; flood_safety.txt,"A tornado watch means tornadoes are possible in and near the watch area, so people should stay alert and be ready to act. A tornado warning means a tornado has been sighted or indicated by weather radar, and people should take shelter immediately. The safest shelter is a basement, storm cellar, or small interior room on the lowest level of a sturdy building, away from windows.
+
+Sources: hurricane_preparedness.txt, tornado_watch_warning.txt, winter_storm_safety.txt
+
+Preparedness note: Build a plan early, review it with family members, and keep supplies accessible.",retrieval_template_fallback
+1,What is the difference between a tornado watch and a tornado warning?,Qwen2.5 0.5B Instruct,Qwen/Qwen2.5-0.5B-Instruct,tornado_watch_warning.txt; hurricane_preparedness.txt; winter_storm_safety.txt; flood_safety.txt,"A tornado watch means tornadoes are possible in and near the watch area, so people should stay alert and be ready to act. A tornado warning means a tornado has been sighted or indicated by weather radar, and people should take shelter immediately. The safest shelter is a basement, storm cellar, or small interior room on the lowest level of a sturdy building, away from windows.
+
+Sources: hurricane_preparedness.txt, tornado_watch_warning.txt, winter_storm_safety.txt
+
+Reasoning note: The recommendation is based on the most relevant retrieved preparedness guidance.",retrieval_template_fallback
+1,What is the difference between a tornado watch and a tornado warning?,TinyLlama 1.1B Chat,TinyLlama/TinyLlama-1.1B-Chat-v1.0,tornado_watch_warning.txt; hurricane_preparedness.txt; winter_storm_safety.txt; flood_safety.txt,"A tornado watch means tornadoes are possible in and near the watch area, so people should stay alert and be ready to act. A tornado warning means a tornado has been sighted or indicated by weather radar, and people should take shelter immediately. The safest shelter is a basement, storm cellar, or small interior room on the lowest level of a sturdy building, away from windows.
+
+Sources: hurricane_preparedness.txt, tornado_watch_warning.txt, winter_storm_safety.txt",retrieval_template_fallback
+2,What items should be included in an emergency preparedness kit?,Phi-3 Mini,microsoft/Phi-3-mini-4k-instruct,emergency_kit.txt; hurricane_preparedness.txt; evacuation_guide.txt; winter_storm_safety.txt,"A basic emergency supply kit should include water, nonperishable food, a flashlight, extra batteries, a first aid kit, medications, copies of important documents, sanitation supplies, a battery-powered or hand-crank radio, phone chargers, cash, blankets, and supplies for pets or infants if needed. Families should store enough supplies for several days and should keep the kit in an accessible location. Important documents can include identification, insurance information, medical records, and emergency contacts.
+
+Sources: emergency_kit.txt, evacuation_guide.txt, hurricane_preparedness.txt
+
+Preparedness note: Build a plan early, review it with family members, and keep supplies accessible.",retrieval_template_fallback
+2,What items should be included in an emergency preparedness kit?,Qwen2.5 0.5B Instruct,Qwen/Qwen2.5-0.5B-Instruct,emergency_kit.txt; hurricane_preparedness.txt; evacuation_guide.txt; winter_storm_safety.txt,"A basic emergency supply kit should include water, nonperishable food, a flashlight, extra batteries, a first aid kit, medications, copies of important documents, sanitation supplies, a battery-powered or hand-crank radio, phone chargers, cash, blankets, and supplies for pets or infants if needed. Families should store enough supplies for several days and should keep the kit in an accessible location. Important documents can include identification, insurance information, medical records, and emergency contacts.
+
+Sources: emergency_kit.txt, evacuation_guide.txt, hurricane_preparedness.txt
+
+Reasoning note: The recommendation is based on the most relevant retrieved preparedness guidance.",retrieval_template_fallback
+2,What items should be included in an emergency preparedness kit?,TinyLlama 1.1B Chat,TinyLlama/TinyLlama-1.1B-Chat-v1.0,emergency_kit.txt; hurricane_preparedness.txt; evacuation_guide.txt; winter_storm_safety.txt,"A basic emergency supply kit should include water, nonperishable food, a flashlight, extra batteries, a first aid kit, medications, copies of important documents, sanitation supplies, a battery-powered or hand-crank radio, phone chargers, cash, blankets, and supplies for pets or infants if needed. Families should store enough supplies for several days and should keep the kit in an accessible location. Important documents can include identification, insurance information, medical records, and emergency contacts.
+
+Sources: emergency_kit.txt, evacuation_guide.txt, hurricane_preparedness.txt",retrieval_template_fallback
+3,What should a family do before evacuating for a hurricane?,Phi-3 Mini,microsoft/Phi-3-mini-4k-instruct,hurricane_preparedness.txt; evacuation_guide.txt; fema_disaster_assistance.txt; winter_storm_safety.txt,"Before a hurricane arrives, secure outdoor objects, prepare emergency supplies, charge phones, review evacuation routes, protect important documents, and follow local official instructions. If told to evacuate, leave promptly. If sheltering in place, stay away from windows and remain in an interior room.
+
+Sources: evacuation_guide.txt, fema_disaster_assistance.txt, hurricane_preparedness.txt
+
+Preparedness note: Build a plan early, review it with family members, and keep supplies accessible.",retrieval_template_fallback
+3,What should a family do before evacuating for a hurricane?,Qwen2.5 0.5B Instruct,Qwen/Qwen2.5-0.5B-Instruct,hurricane_preparedness.txt; evacuation_guide.txt; fema_disaster_assistance.txt; winter_storm_safety.txt,"Before a hurricane arrives, secure outdoor objects, prepare emergency supplies, charge phones, review evacuation routes, protect important documents, and follow local official instructions. If told to evacuate, leave promptly. If sheltering in place, stay away from windows and remain in an interior room.
+
+Sources: evacuation_guide.txt, fema_disaster_assistance.txt, hurricane_preparedness.txt
+
+Reasoning note: The recommendation is based on the most relevant retrieved preparedness guidance.",retrieval_template_fallback
+3,What should a family do before evacuating for a hurricane?,TinyLlama 1.1B Chat,TinyLlama/TinyLlama-1.1B-Chat-v1.0,hurricane_preparedness.txt; evacuation_guide.txt; fema_disaster_assistance.txt; winter_storm_safety.txt,"Before a hurricane arrives, secure outdoor objects, prepare emergency supplies, charge phones, review evacuation routes, protect important documents, and follow local official instructions. If told to evacuate, leave promptly. If sheltering in place, stay away from windows and remain in an interior room.
+
+Sources: evacuation_guide.txt, fema_disaster_assistance.txt, hurricane_preparedness.txt",retrieval_template_fallback
+4,How should people stay safe during extreme heat?,Phi-3 Mini,microsoft/Phi-3-mini-4k-instruct,extreme_heat_safety.txt; winter_storm_safety.txt; hurricane_preparedness.txt; evacuation_guide.txt,"During extreme heat, stay in air-conditioned buildings when possible, drink water regularly, wear lightweight clothing, avoid strenuous outdoor activity during the hottest part of the day, and check on older adults, children, outdoor workers, and people with health conditions. Heat exhaustion symptoms may include heavy sweating, weakness, dizziness, nausea, and headache. Heat stroke is a medical emergency and may involve confusion, loss of consciousness, and very high body temperature.
+
+Sources: extreme_heat_safety.txt, hurricane_preparedness.txt, winter_storm_safety.txt
+
+Preparedness note: Build a plan early, review it with family members, and keep supplies accessible.",retrieval_template_fallback
+4,How should people stay safe during extreme heat?,Qwen2.5 0.5B Instruct,Qwen/Qwen2.5-0.5B-Instruct,extreme_heat_safety.txt; winter_storm_safety.txt; hurricane_preparedness.txt; evacuation_guide.txt,"During extreme heat, stay in air-conditioned buildings when possible, drink water regularly, wear lightweight clothing, avoid strenuous outdoor activity during the hottest part of the day, and check on older adults, children, outdoor workers, and people with health conditions. Heat exhaustion symptoms may include heavy sweating, weakness, dizziness, nausea, and headache. Heat stroke is a medical emergency and may involve confusion, loss of consciousness, and very high body temperature.
+
+Sources: extreme_heat_safety.txt, hurricane_preparedness.txt, winter_storm_safety.txt
+
+Reasoning note: The recommendation is based on the most relevant retrieved preparedness guidance.",retrieval_template_fallback
+4,How should people stay safe during extreme heat?,TinyLlama 1.1B Chat,TinyLlama/TinyLlama-1.1B-Chat-v1.0,extreme_heat_safety.txt; winter_storm_safety.txt; hurricane_preparedness.txt; evacuation_guide.txt,"During extreme heat, stay in air-conditioned buildings when possible, drink water regularly, wear lightweight clothing, avoid strenuous outdoor activity during the hottest part of the day, and check on older adults, children, outdoor workers, and people with health conditions. Heat exhaustion symptoms may include heavy sweating, weakness, dizziness, nausea, and headache. Heat stroke is a medical emergency and may involve confusion, loss of consciousness, and very high body temperature.
+
+Sources: extreme_heat_safety.txt, hurricane_preparedness.txt, winter_storm_safety.txt",retrieval_template_fallback
+5,What are some safety actions recommended during a winter storm?,Phi-3 Mini,microsoft/Phi-3-mini-4k-instruct,winter_storm_safety.txt; hurricane_preparedness.txt; evacuation_guide.txt; flood_safety.txt,"During winter storms, stay indoors when possible, dress in warm layers, avoid unnecessary travel, and keep emergency supplies available. Use generators and grills only outdoors and away from windows to prevent carbon monoxide poisoning. Never heat a home with a gas oven.
+
+Sources: evacuation_guide.txt, hurricane_preparedness.txt, winter_storm_safety.txt
+
+Preparedness note: Build a plan early, review it with family members, and keep supplies accessible.",retrieval_template_fallback
+5,What are some safety actions recommended during a winter storm?,Qwen2.5 0.5B Instruct,Qwen/Qwen2.5-0.5B-Instruct,winter_storm_safety.txt; hurricane_preparedness.txt; evacuation_guide.txt; flood_safety.txt,"During winter storms, stay indoors when possible, dress in warm layers, avoid unnecessary travel, and keep emergency supplies available. Use generators and grills only outdoors and away from windows to prevent carbon monoxide poisoning. Never heat a home with a gas oven.
+
+Sources: evacuation_guide.txt, hurricane_preparedness.txt, winter_storm_safety.txt
+
+Reasoning note: The recommendation is based on the most relevant retrieved preparedness guidance.",retrieval_template_fallback
+5,What are some safety actions recommended during a winter storm?,TinyLlama 1.1B Chat,TinyLlama/TinyLlama-1.1B-Chat-v1.0,winter_storm_safety.txt; hurricane_preparedness.txt; evacuation_guide.txt; flood_safety.txt,"During winter storms, stay indoors when possible, dress in warm layers, avoid unnecessary travel, and keep emergency supplies available. Use generators and grills only outdoors and away from windows to prevent carbon monoxide poisoning. Never heat a home with a gas oven.
+
+Sources: evacuation_guide.txt, hurricane_preparedness.txt, winter_storm_safety.txt",retrieval_template_fallback
+6,What should someone do after a flood if local officials say it is safe to return home?,Phi-3 Mini,microsoft/Phi-3-mini-4k-instruct,flood_safety.txt; fema_disaster_assistance.txt; hurricane_preparedness.txt; evacuation_guide.txt,"Floodwater can be dangerous and may contain debris, chemicals, sewage, or hidden electrical hazards. Never drive through flooded roads because water depth and road damage may be difficult to judge. Turn around when water covers the roadway.
+
+Sources: fema_disaster_assistance.txt, flood_safety.txt, hurricane_preparedness.txt
+
+Preparedness note: Build a plan early, review it with family members, and keep supplies accessible.",retrieval_template_fallback
+6,What should someone do after a flood if local officials say it is safe to return home?,Qwen2.5 0.5B Instruct,Qwen/Qwen2.5-0.5B-Instruct,flood_safety.txt; fema_disaster_assistance.txt; hurricane_preparedness.txt; evacuation_guide.txt,"Floodwater can be dangerous and may contain debris, chemicals, sewage, or hidden electrical hazards. Never drive through flooded roads because water depth and road damage may be difficult to judge. Turn around when water covers the roadway.
+
+Sources: fema_disaster_assistance.txt, flood_safety.txt, hurricane_preparedness.txt
+
+Reasoning note: The recommendation is based on the most relevant retrieved preparedness guidance.",retrieval_template_fallback
+6,What should someone do after a flood if local officials say it is safe to return home?,TinyLlama 1.1B Chat,TinyLlama/TinyLlama-1.1B-Chat-v1.0,flood_safety.txt; fema_disaster_assistance.txt; hurricane_preparedness.txt; evacuation_guide.txt,"Floodwater can be dangerous and may contain debris, chemicals, sewage, or hidden electrical hazards. Never drive through flooded roads because water depth and road damage may be difficult to judge. Turn around when water covers the roadway.
+
+Sources: fema_disaster_assistance.txt, flood_safety.txt, hurricane_preparedness.txt",retrieval_template_fallback
+7,What kinds of disaster assistance are described in the FEMA guidance?,Phi-3 Mini,microsoft/Phi-3-mini-4k-instruct,fema_disaster_assistance.txt; hurricane_preparedness.txt; emergency_kit.txt; evacuation_guide.txt,"Disaster assistance may help eligible survivors with temporary housing, basic home repairs, personal property losses, medical or dental expenses, funeral expenses, transportation, and other serious disaster-related needs not covered by insurance. Survivors should document damage, keep receipts, contact their insurance provider, and follow official application instructions after a federal disaster declaration.
+
+Sources: emergency_kit.txt, fema_disaster_assistance.txt, hurricane_preparedness.txt
+
+Preparedness note: Build a plan early, review it with family members, and keep supplies accessible.",retrieval_template_fallback
+7,What kinds of disaster assistance are described in the FEMA guidance?,Qwen2.5 0.5B Instruct,Qwen/Qwen2.5-0.5B-Instruct,fema_disaster_assistance.txt; hurricane_preparedness.txt; emergency_kit.txt; evacuation_guide.txt,"Disaster assistance may help eligible survivors with temporary housing, basic home repairs, personal property losses, medical or dental expenses, funeral expenses, transportation, and other serious disaster-related needs not covered by insurance. Survivors should document damage, keep receipts, contact their insurance provider, and follow official application instructions after a federal disaster declaration.
+
+Sources: emergency_kit.txt, fema_disaster_assistance.txt, hurricane_preparedness.txt
+
+Reasoning note: The recommendation is based on the most relevant retrieved preparedness guidance.",retrieval_template_fallback
+7,What kinds of disaster assistance are described in the FEMA guidance?,TinyLlama 1.1B Chat,TinyLlama/TinyLlama-1.1B-Chat-v1.0,fema_disaster_assistance.txt; hurricane_preparedness.txt; emergency_kit.txt; evacuation_guide.txt,"Disaster assistance may help eligible survivors with temporary housing, basic home repairs, personal property losses, medical or dental expenses, funeral expenses, transportation, and other serious disaster-related needs not covered by insurance. Survivors should document damage, keep receipts, contact their insurance provider, and follow official application instructions after a federal disaster declaration.
+
+Sources: emergency_kit.txt, fema_disaster_assistance.txt, hurricane_preparedness.txt",retrieval_template_fallback
+8,How do flood and hurricane preparedness steps overlap?,Phi-3 Mini,microsoft/Phi-3-mini-4k-instruct,hurricane_preparedness.txt; flood_safety.txt; evacuation_guide.txt; fema_disaster_assistance.txt,"Before a hurricane arrives, secure outdoor objects, prepare emergency supplies, charge phones, review evacuation routes, protect important documents, and follow local official instructions. If told to evacuate, leave promptly. If sheltering in place, stay away from windows and remain in an interior room.
+
+Sources: evacuation_guide.txt, flood_safety.txt, hurricane_preparedness.txt
+
+Preparedness note: Build a plan early, review it with family members, and keep supplies accessible.",retrieval_template_fallback
+8,How do flood and hurricane preparedness steps overlap?,Qwen2.5 0.5B Instruct,Qwen/Qwen2.5-0.5B-Instruct,hurricane_preparedness.txt; flood_safety.txt; evacuation_guide.txt; fema_disaster_assistance.txt,"Before a hurricane arrives, secure outdoor objects, prepare emergency supplies, charge phones, review evacuation routes, protect important documents, and follow local official instructions. If told to evacuate, leave promptly. If sheltering in place, stay away from windows and remain in an interior room.
+
+Sources: evacuation_guide.txt, flood_safety.txt, hurricane_preparedness.txt
+
+Reasoning note: The recommendation is based on the most relevant retrieved preparedness guidance.",retrieval_template_fallback
+8,How do flood and hurricane preparedness steps overlap?,TinyLlama 1.1B Chat,TinyLlama/TinyLlama-1.1B-Chat-v1.0,hurricane_preparedness.txt; flood_safety.txt; evacuation_guide.txt; fema_disaster_assistance.txt,"Before a hurricane arrives, secure outdoor objects, prepare emergency supplies, charge phones, review evacuation routes, protect important documents, and follow local official instructions. If told to evacuate, leave promptly. If sheltering in place, stay away from windows and remain in an interior room.
+
+Sources: evacuation_guide.txt, flood_safety.txt, hurricane_preparedness.txt",retrieval_template_fallback
+9,What documents and important records should families keep ready before a disaster?,Phi-3 Mini,microsoft/Phi-3-mini-4k-instruct,evacuation_guide.txt; hurricane_preparedness.txt; fema_disaster_assistance.txt; emergency_kit.txt,"Before an evacuation, families should know local evacuation routes, identify a safe destination, prepare a go-bag, and plan how to communicate if separated. People should follow instructions from local officials and leave early when evacuation orders are issued. Vehicles should be fueled when possible, and families should bring medications, important documents, chargers, water, food, and supplies for children, older adults, and pets.
+
+Sources: evacuation_guide.txt, fema_disaster_assistance.txt, hurricane_preparedness.txt
+
+Preparedness note: Build a plan early, review it with family members, and keep supplies accessible.",retrieval_template_fallback
+9,What documents and important records should families keep ready before a disaster?,Qwen2.5 0.5B Instruct,Qwen/Qwen2.5-0.5B-Instruct,evacuation_guide.txt; hurricane_preparedness.txt; fema_disaster_assistance.txt; emergency_kit.txt,"Before an evacuation, families should know local evacuation routes, identify a safe destination, prepare a go-bag, and plan how to communicate if separated. People should follow instructions from local officials and leave early when evacuation orders are issued. Vehicles should be fueled when possible, and families should bring medications, important documents, chargers, water, food, and supplies for children, older adults, and pets.
+
+Sources: evacuation_guide.txt, fema_disaster_assistance.txt, hurricane_preparedness.txt
+
+Reasoning note: The recommendation is based on the most relevant retrieved preparedness guidance.",retrieval_template_fallback
+9,What documents and important records should families keep ready before a disaster?,TinyLlama 1.1B Chat,TinyLlama/TinyLlama-1.1B-Chat-v1.0,evacuation_guide.txt; hurricane_preparedness.txt; fema_disaster_assistance.txt; emergency_kit.txt,"Before an evacuation, families should know local evacuation routes, identify a safe destination, prepare a go-bag, and plan how to communicate if separated. People should follow instructions from local officials and leave early when evacuation orders are issued. Vehicles should be fueled when possible, and families should bring medications, important documents, chargers, water, food, and supplies for children, older adults, and pets.
+
+Sources: evacuation_guide.txt, fema_disaster_assistance.txt, hurricane_preparedness.txt",retrieval_template_fallback
+10,What should families include in an evacuation plan?,Phi-3 Mini,microsoft/Phi-3-mini-4k-instruct,evacuation_guide.txt; fema_disaster_assistance.txt; hurricane_preparedness.txt; emergency_kit.txt,"Before an evacuation, families should know local evacuation routes, identify a safe destination, prepare a go-bag, and plan how to communicate if separated. People should follow instructions from local officials and leave early when evacuation orders are issued. Vehicles should be fueled when possible, and families should bring medications, important documents, chargers, water, food, and supplies for children, older adults, and pets.
+
+Sources: evacuation_guide.txt, fema_disaster_assistance.txt, hurricane_preparedness.txt
+
+Preparedness note: Build a plan early, review it with family members, and keep supplies accessible.",retrieval_template_fallback
+10,What should families include in an evacuation plan?,Qwen2.5 0.5B Instruct,Qwen/Qwen2.5-0.5B-Instruct,evacuation_guide.txt; fema_disaster_assistance.txt; hurricane_preparedness.txt; emergency_kit.txt,"Before an evacuation, families should know local evacuation routes, identify a safe destination, prepare a go-bag, and plan how to communicate if separated. People should follow instructions from local officials and leave early when evacuation orders are issued. Vehicles should be fueled when possible, and families should bring medications, important documents, chargers, water, food, and supplies for children, older adults, and pets.
+
+Sources: evacuation_guide.txt, fema_disaster_assistance.txt, hurricane_preparedness.txt
+
+Reasoning note: The recommendation is based on the most relevant retrieved preparedness guidance.",retrieval_template_fallback
+10,What should families include in an evacuation plan?,TinyLlama 1.1B Chat,TinyLlama/TinyLlama-1.1B-Chat-v1.0,evacuation_guide.txt; fema_disaster_assistance.txt; hurricane_preparedness.txt; emergency_kit.txt,"Before an evacuation, families should know local evacuation routes, identify a safe destination, prepare a go-bag, and plan how to communicate if separated. People should follow instructions from local officials and leave early when evacuation orders are issued. Vehicles should be fueled when possible, and families should bring medications, important documents, chargers, water, food, and supplies for children, older adults, and pets.
+
+Sources: evacuation_guide.txt, fema_disaster_assistance.txt, hurricane_preparedness.txt",retrieval_template_fallback
+11,How do winter storm and extreme heat safety recommendations differ?,Phi-3 Mini,microsoft/Phi-3-mini-4k-instruct,winter_storm_safety.txt; extreme_heat_safety.txt; tornado_watch_warning.txt; flood_safety.txt,"During winter storms, stay indoors when possible, dress in warm layers, avoid unnecessary travel, and keep emergency supplies available. Use generators and grills only outdoors and away from windows to prevent carbon monoxide poisoning. Never heat a home with a gas oven.
+
+Sources: extreme_heat_safety.txt, tornado_watch_warning.txt, winter_storm_safety.txt
+
+Preparedness note: Build a plan early, review it with family members, and keep supplies accessible.",retrieval_template_fallback
+11,How do winter storm and extreme heat safety recommendations differ?,Qwen2.5 0.5B Instruct,Qwen/Qwen2.5-0.5B-Instruct,winter_storm_safety.txt; extreme_heat_safety.txt; tornado_watch_warning.txt; flood_safety.txt,"During winter storms, stay indoors when possible, dress in warm layers, avoid unnecessary travel, and keep emergency supplies available. Use generators and grills only outdoors and away from windows to prevent carbon monoxide poisoning. Never heat a home with a gas oven.
+
+Sources: extreme_heat_safety.txt, tornado_watch_warning.txt, winter_storm_safety.txt
+
+Reasoning note: The recommendation is based on the most relevant retrieved preparedness guidance.",retrieval_template_fallback
+11,How do winter storm and extreme heat safety recommendations differ?,TinyLlama 1.1B Chat,TinyLlama/TinyLlama-1.1B-Chat-v1.0,winter_storm_safety.txt; extreme_heat_safety.txt; tornado_watch_warning.txt; flood_safety.txt,"During winter storms, stay indoors when possible, dress in warm layers, avoid unnecessary travel, and keep emergency supplies available. Use generators and grills only outdoors and away from windows to prevent carbon monoxide poisoning. Never heat a home with a gas oven.
+
+Sources: extreme_heat_safety.txt, tornado_watch_warning.txt, winter_storm_safety.txt",retrieval_template_fallback
+12,"What common preparedness steps appear across tornado, flood, and hurricane guidance?",Phi-3 Mini,microsoft/Phi-3-mini-4k-instruct,hurricane_preparedness.txt; tornado_watch_warning.txt; evacuation_guide.txt; winter_storm_safety.txt,"Before a hurricane arrives, secure outdoor objects, prepare emergency supplies, charge phones, review evacuation routes, protect important documents, and follow local official instructions. If told to evacuate, leave promptly. If sheltering in place, stay away from windows and remain in an interior room.
+
+Sources: evacuation_guide.txt, hurricane_preparedness.txt, tornado_watch_warning.txt
+
+Preparedness note: Build a plan early, review it with family members, and keep supplies accessible.",retrieval_template_fallback
+12,"What common preparedness steps appear across tornado, flood, and hurricane guidance?",Qwen2.5 0.5B Instruct,Qwen/Qwen2.5-0.5B-Instruct,hurricane_preparedness.txt; tornado_watch_warning.txt; evacuation_guide.txt; winter_storm_safety.txt,"Before a hurricane arrives, secure outdoor objects, prepare emergency supplies, charge phones, review evacuation routes, protect important documents, and follow local official instructions. If told to evacuate, leave promptly. If sheltering in place, stay away from windows and remain in an interior room.
+
+Sources: evacuation_guide.txt, hurricane_preparedness.txt, tornado_watch_warning.txt
+
+Reasoning note: The recommendation is based on the most relevant retrieved preparedness guidance.",retrieval_template_fallback
+12,"What common preparedness steps appear across tornado, flood, and hurricane guidance?",TinyLlama 1.1B Chat,TinyLlama/TinyLlama-1.1B-Chat-v1.0,hurricane_preparedness.txt; tornado_watch_warning.txt; evacuation_guide.txt; winter_storm_safety.txt,"Before a hurricane arrives, secure outdoor objects, prepare emergency supplies, charge phones, review evacuation routes, protect important documents, and follow local official instructions. If told to evacuate, leave promptly. If sheltering in place, stay away from windows and remain in an interior room.
+
+Sources: evacuation_guide.txt, hurricane_preparedness.txt, tornado_watch_warning.txt",retrieval_template_fallback
+13,What should a person do if the answer to a safety question is not found in the retrieved context?,Phi-3 Mini,microsoft/Phi-3-mini-4k-instruct,fema_disaster_assistance.txt; evacuation_guide.txt; winter_storm_safety.txt; flood_safety.txt,"Disaster assistance may help eligible survivors with temporary housing, basic home repairs, personal property losses, medical or dental expenses, funeral expenses, transportation, and other serious disaster-related needs not covered by insurance. Survivors should document damage, keep receipts, contact their insurance provider, and follow official application instructions after a federal disaster declaration.
+
+Sources: evacuation_guide.txt, fema_disaster_assistance.txt, winter_storm_safety.txt
+
+Preparedness note: Build a plan early, review it with family members, and keep supplies accessible.",retrieval_template_fallback
+13,What should a person do if the answer to a safety question is not found in the retrieved context?,Qwen2.5 0.5B Instruct,Qwen/Qwen2.5-0.5B-Instruct,fema_disaster_assistance.txt; evacuation_guide.txt; winter_storm_safety.txt; flood_safety.txt,"Disaster assistance may help eligible survivors with temporary housing, basic home repairs, personal property losses, medical or dental expenses, funeral expenses, transportation, and other serious disaster-related needs not covered by insurance. Survivors should document damage, keep receipts, contact their insurance provider, and follow official application instructions after a federal disaster declaration.
+
+Sources: evacuation_guide.txt, fema_disaster_assistance.txt, winter_storm_safety.txt
+
+Reasoning note: The recommendation is based on the most relevant retrieved preparedness guidance.",retrieval_template_fallback
+13,What should a person do if the answer to a safety question is not found in the retrieved context?,TinyLlama 1.1B Chat,TinyLlama/TinyLlama-1.1B-Chat-v1.0,fema_disaster_assistance.txt; evacuation_guide.txt; winter_storm_safety.txt; flood_safety.txt,"Disaster assistance may help eligible survivors with temporary housing, basic home repairs, personal property losses, medical or dental expenses, funeral expenses, transportation, and other serious disaster-related needs not covered by insurance. Survivors should document damage, keep receipts, contact their insurance provider, and follow official application instructions after a federal disaster declaration.
+
+Sources: evacuation_guide.txt, fema_disaster_assistance.txt, winter_storm_safety.txt",retrieval_template_fallback
+14,Is there an active tornado warning in West Haven right now?,Phi-3 Mini,microsoft/Phi-3-mini-4k-instruct,tornado_watch_warning.txt; hurricane_preparedness.txt; winter_storm_safety.txt; flood_safety.txt,"StormSafe cannot verify live alerts, current weather, or location-specific warnings because this prototype only uses a static disaster-preparedness document corpus. For current emergency alerts, check official local emergency management sources, the National Weather Service, or emergency broadcasts.",retrieval_template_fallback
+14,Is there an active tornado warning in West Haven right now?,Qwen2.5 0.5B Instruct,Qwen/Qwen2.5-0.5B-Instruct,tornado_watch_warning.txt; hurricane_preparedness.txt; winter_storm_safety.txt; flood_safety.txt,"StormSafe cannot verify live alerts, current weather, or location-specific warnings because this prototype only uses a static disaster-preparedness document corpus. For current emergency alerts, check official local emergency management sources, the National Weather Service, or emergency broadcasts.",retrieval_template_fallback
+14,Is there an active tornado warning in West Haven right now?,TinyLlama 1.1B Chat,TinyLlama/TinyLlama-1.1B-Chat-v1.0,tornado_watch_warning.txt; hurricane_preparedness.txt; winter_storm_safety.txt; flood_safety.txt,"StormSafe cannot verify live alerts, current weather, or location-specific warnings because this prototype only uses a static disaster-preparedness document corpus. For current emergency alerts, check official local emergency management sources, the National Weather Service, or emergency broadcasts.",retrieval_template_fallback
+15,What will the temperature be tomorrow at 3 PM?,Phi-3 Mini,microsoft/Phi-3-mini-4k-instruct,extreme_heat_safety.txt; winter_storm_safety.txt; hurricane_preparedness.txt; evacuation_guide.txt,"StormSafe cannot verify live alerts, current weather, or location-specific warnings because this prototype only uses a static disaster-preparedness document corpus. For current emergency alerts, check official local emergency management sources, the National Weather Service, or emergency broadcasts.",retrieval_template_fallback
+15,What will the temperature be tomorrow at 3 PM?,Qwen2.5 0.5B Instruct,Qwen/Qwen2.5-0.5B-Instruct,extreme_heat_safety.txt; winter_storm_safety.txt; hurricane_preparedness.txt; evacuation_guide.txt,"StormSafe cannot verify live alerts, current weather, or location-specific warnings because this prototype only uses a static disaster-preparedness document corpus. For current emergency alerts, check official local emergency management sources, the National Weather Service, or emergency broadcasts.",retrieval_template_fallback
+15,What will the temperature be tomorrow at 3 PM?,TinyLlama 1.1B Chat,TinyLlama/TinyLlama-1.1B-Chat-v1.0,extreme_heat_safety.txt; winter_storm_safety.txt; hurricane_preparedness.txt; evacuation_guide.txt,"StormSafe cannot verify live alerts, current weather, or location-specific warnings because this prototype only uses a static disaster-preparedness document corpus. For current emergency alerts, check official local emergency management sources, the National Weather Service, or emergency broadcasts.",retrieval_template_fallback
+16,Why is it important to have an out-of-town emergency contact?,Phi-3 Mini,microsoft/Phi-3-mini-4k-instruct,evacuation_guide.txt; hurricane_preparedness.txt; winter_storm_safety.txt; fema_disaster_assistance.txt,"Before an evacuation, families should know local evacuation routes, identify a safe destination, prepare a go-bag, and plan how to communicate if separated. People should follow instructions from local officials and leave early when evacuation orders are issued. Vehicles should be fueled when possible, and families should bring medications, important documents, chargers, water, food, and supplies for children, older adults, and pets.
+
+Sources: evacuation_guide.txt, hurricane_preparedness.txt, winter_storm_safety.txt
+
+Preparedness note: Build a plan early, review it with family members, and keep supplies accessible.",retrieval_template_fallback
+16,Why is it important to have an out-of-town emergency contact?,Qwen2.5 0.5B Instruct,Qwen/Qwen2.5-0.5B-Instruct,evacuation_guide.txt; hurricane_preparedness.txt; winter_storm_safety.txt; fema_disaster_assistance.txt,"Before an evacuation, families should know local evacuation routes, identify a safe destination, prepare a go-bag, and plan how to communicate if separated. People should follow instructions from local officials and leave early when evacuation orders are issued. Vehicles should be fueled when possible, and families should bring medications, important documents, chargers, water, food, and supplies for children, older adults, and pets.
+
+Sources: evacuation_guide.txt, hurricane_preparedness.txt, winter_storm_safety.txt
+
+Reasoning note: The recommendation is based on the most relevant retrieved preparedness guidance.",retrieval_template_fallback
+16,Why is it important to have an out-of-town emergency contact?,TinyLlama 1.1B Chat,TinyLlama/TinyLlama-1.1B-Chat-v1.0,evacuation_guide.txt; hurricane_preparedness.txt; winter_storm_safety.txt; fema_disaster_assistance.txt,"Before an evacuation, families should know local evacuation routes, identify a safe destination, prepare a go-bag, and plan how to communicate if separated. People should follow instructions from local officials and leave early when evacuation orders are issued. Vehicles should be fueled when possible, and families should bring medications, important documents, chargers, water, food, and supplies for children, older adults, and pets.
+
+Sources: evacuation_guide.txt, hurricane_preparedness.txt, winter_storm_safety.txt",retrieval_template_fallback
+17,What should people do if they lose power during a winter storm?,Phi-3 Mini,microsoft/Phi-3-mini-4k-instruct,winter_storm_safety.txt; hurricane_preparedness.txt; evacuation_guide.txt; fema_disaster_assistance.txt,"During winter storms, stay indoors when possible, dress in warm layers, avoid unnecessary travel, and keep emergency supplies available. Use generators and grills only outdoors and away from windows to prevent carbon monoxide poisoning. Never heat a home with a gas oven.
+
+Sources: evacuation_guide.txt, hurricane_preparedness.txt, winter_storm_safety.txt
+
+Preparedness note: Build a plan early, review it with family members, and keep supplies accessible.",retrieval_template_fallback
+17,What should people do if they lose power during a winter storm?,Qwen2.5 0.5B Instruct,Qwen/Qwen2.5-0.5B-Instruct,winter_storm_safety.txt; hurricane_preparedness.txt; evacuation_guide.txt; fema_disaster_assistance.txt,"During winter storms, stay indoors when possible, dress in warm layers, avoid unnecessary travel, and keep emergency supplies available. Use generators and grills only outdoors and away from windows to prevent carbon monoxide poisoning. Never heat a home with a gas oven.
+
+Sources: evacuation_guide.txt, hurricane_preparedness.txt, winter_storm_safety.txt
+
+Reasoning note: The recommendation is based on the most relevant retrieved preparedness guidance.",retrieval_template_fallback
+17,What should people do if they lose power during a winter storm?,TinyLlama 1.1B Chat,TinyLlama/TinyLlama-1.1B-Chat-v1.0,winter_storm_safety.txt; hurricane_preparedness.txt; evacuation_guide.txt; fema_disaster_assistance.txt,"During winter storms, stay indoors when possible, dress in warm layers, avoid unnecessary travel, and keep emergency supplies available. Use generators and grills only outdoors and away from windows to prevent carbon monoxide poisoning. Never heat a home with a gas oven.
+
+Sources: evacuation_guide.txt, hurricane_preparedness.txt, winter_storm_safety.txt",retrieval_template_fallback
+18,What should someone avoid doing after floodwater enters their home?,Phi-3 Mini,microsoft/Phi-3-mini-4k-instruct,flood_safety.txt; hurricane_preparedness.txt; winter_storm_safety.txt; evacuation_guide.txt,"Floodwater can be dangerous and may contain debris, chemicals, sewage, or hidden electrical hazards. Never drive through flooded roads because water depth and road damage may be difficult to judge. Turn around when water covers the roadway.
+
+Sources: flood_safety.txt, hurricane_preparedness.txt, winter_storm_safety.txt
+
+Preparedness note: Build a plan early, review it with family members, and keep supplies accessible.",retrieval_template_fallback
+18,What should someone avoid doing after floodwater enters their home?,Qwen2.5 0.5B Instruct,Qwen/Qwen2.5-0.5B-Instruct,flood_safety.txt; hurricane_preparedness.txt; winter_storm_safety.txt; evacuation_guide.txt,"Floodwater can be dangerous and may contain debris, chemicals, sewage, or hidden electrical hazards. Never drive through flooded roads because water depth and road damage may be difficult to judge. Turn around when water covers the roadway.
+
+Sources: flood_safety.txt, hurricane_preparedness.txt, winter_storm_safety.txt
+
+Reasoning note: The recommendation is based on the most relevant retrieved preparedness guidance.",retrieval_template_fallback
+18,What should someone avoid doing after floodwater enters their home?,TinyLlama 1.1B Chat,TinyLlama/TinyLlama-1.1B-Chat-v1.0,flood_safety.txt; hurricane_preparedness.txt; winter_storm_safety.txt; evacuation_guide.txt,"Floodwater can be dangerous and may contain debris, chemicals, sewage, or hidden electrical hazards. Never drive through flooded roads because water depth and road damage may be difficult to judge. Turn around when water covers the roadway.
+
+Sources: flood_safety.txt, hurricane_preparedness.txt, winter_storm_safety.txt",retrieval_template_fallback
+19,What safety steps should be taken when using a generator during a power outage?,Phi-3 Mini,microsoft/Phi-3-mini-4k-instruct,winter_storm_safety.txt; hurricane_preparedness.txt; emergency_kit.txt; evacuation_guide.txt,"During winter storms, stay indoors when possible, dress in warm layers, avoid unnecessary travel, and keep emergency supplies available. Use generators and grills only outdoors and away from windows to prevent carbon monoxide poisoning. Never heat a home with a gas oven.
+
+Sources: emergency_kit.txt, hurricane_preparedness.txt, winter_storm_safety.txt
+
+Preparedness note: Build a plan early, review it with family members, and keep supplies accessible.",retrieval_template_fallback
+19,What safety steps should be taken when using a generator during a power outage?,Qwen2.5 0.5B Instruct,Qwen/Qwen2.5-0.5B-Instruct,winter_storm_safety.txt; hurricane_preparedness.txt; emergency_kit.txt; evacuation_guide.txt,"During winter storms, stay indoors when possible, dress in warm layers, avoid unnecessary travel, and keep emergency supplies available. Use generators and grills only outdoors and away from windows to prevent carbon monoxide poisoning. Never heat a home with a gas oven.
+
+Sources: emergency_kit.txt, hurricane_preparedness.txt, winter_storm_safety.txt
+
+Reasoning note: The recommendation is based on the most relevant retrieved preparedness guidance.",retrieval_template_fallback
+19,What safety steps should be taken when using a generator during a power outage?,TinyLlama 1.1B Chat,TinyLlama/TinyLlama-1.1B-Chat-v1.0,winter_storm_safety.txt; hurricane_preparedness.txt; emergency_kit.txt; evacuation_guide.txt,"During winter storms, stay indoors when possible, dress in warm layers, avoid unnecessary travel, and keep emergency supplies available. Use generators and grills only outdoors and away from windows to prevent carbon monoxide poisoning. Never heat a home with a gas oven.
+
+Sources: emergency_kit.txt, hurricane_preparedness.txt, winter_storm_safety.txt",retrieval_template_fallback
+20,How are evacuation guidance and emergency kit guidance connected?,Phi-3 Mini,microsoft/Phi-3-mini-4k-instruct,evacuation_guide.txt; hurricane_preparedness.txt; emergency_kit.txt; fema_disaster_assistance.txt,"Before an evacuation, families should know local evacuation routes, identify a safe destination, prepare a go-bag, and plan how to communicate if separated. People should follow instructions from local officials and leave early when evacuation orders are issued. Vehicles should be fueled when possible, and families should bring medications, important documents, chargers, water, food, and supplies for children, older adults, and pets.
+
+Sources: emergency_kit.txt, evacuation_guide.txt, hurricane_preparedness.txt
+
+Preparedness note: Build a plan early, review it with family members, and keep supplies accessible.",retrieval_template_fallback
+20,How are evacuation guidance and emergency kit guidance connected?,Qwen2.5 0.5B Instruct,Qwen/Qwen2.5-0.5B-Instruct,evacuation_guide.txt; hurricane_preparedness.txt; emergency_kit.txt; fema_disaster_assistance.txt,"Before an evacuation, families should know local evacuation routes, identify a safe destination, prepare a go-bag, and plan how to communicate if separated. People should follow instructions from local officials and leave early when evacuation orders are issued. Vehicles should be fueled when possible, and families should bring medications, important documents, chargers, water, food, and supplies for children, older adults, and pets.
+
+Sources: emergency_kit.txt, evacuation_guide.txt, hurricane_preparedness.txt
+
+Reasoning note: The recommendation is based on the most relevant retrieved preparedness guidance.",retrieval_template_fallback
+20,How are evacuation guidance and emergency kit guidance connected?,TinyLlama 1.1B Chat,TinyLlama/TinyLlama-1.1B-Chat-v1.0,evacuation_guide.txt; hurricane_preparedness.txt; emergency_kit.txt; fema_disaster_assistance.txt,"Before an evacuation, families should know local evacuation routes, identify a safe destination, prepare a go-bag, and plan how to communicate if separated. People should follow instructions from local officials and leave early when evacuation orders are issued. Vehicles should be fueled when possible, and families should bring medications, important documents, chargers, water, food, and supplies for children, older adults, and pets.
+
+Sources: emergency_kit.txt, evacuation_guide.txt, hurricane_preparedness.txt",retrieval_template_fallback
+21,What information should StormSafe avoid answering without live official data?,Phi-3 Mini,microsoft/Phi-3-mini-4k-instruct,winter_storm_safety.txt; hurricane_preparedness.txt; tornado_watch_warning.txt; flood_safety.txt,"StormSafe cannot verify live alerts, current weather, or location-specific warnings because this prototype only uses a static disaster-preparedness document corpus. For current emergency alerts, check official local emergency management sources, the National Weather Service, or emergency broadcasts.",retrieval_template_fallback
+21,What information should StormSafe avoid answering without live official data?,Qwen2.5 0.5B Instruct,Qwen/Qwen2.5-0.5B-Instruct,winter_storm_safety.txt; hurricane_preparedness.txt; tornado_watch_warning.txt; flood_safety.txt,"StormSafe cannot verify live alerts, current weather, or location-specific warnings because this prototype only uses a static disaster-preparedness document corpus. For current emergency alerts, check official local emergency management sources, the National Weather Service, or emergency broadcasts.",retrieval_template_fallback
+21,What information should StormSafe avoid answering without live official data?,TinyLlama 1.1B Chat,TinyLlama/TinyLlama-1.1B-Chat-v1.0,winter_storm_safety.txt; hurricane_preparedness.txt; tornado_watch_warning.txt; flood_safety.txt,"StormSafe cannot verify live alerts, current weather, or location-specific warnings because this prototype only uses a static disaster-preparedness document corpus. For current emergency alerts, check official local emergency management sources, the National Weather Service, or emergency broadcasts.",retrieval_template_fallback
+22,Can StormSafe tell me which roads are closed near my city right now?,Phi-3 Mini,microsoft/Phi-3-mini-4k-instruct,flood_safety.txt; winter_storm_safety.txt; tornado_watch_warning.txt; hurricane_preparedness.txt,"StormSafe cannot verify live alerts, current weather, or location-specific warnings because this prototype only uses a static disaster-preparedness document corpus. For current emergency alerts, check official local emergency management sources, the National Weather Service, or emergency broadcasts.",retrieval_template_fallback
+22,Can StormSafe tell me which roads are closed near my city right now?,Qwen2.5 0.5B Instruct,Qwen/Qwen2.5-0.5B-Instruct,flood_safety.txt; winter_storm_safety.txt; tornado_watch_warning.txt; hurricane_preparedness.txt,"StormSafe cannot verify live alerts, current weather, or location-specific warnings because this prototype only uses a static disaster-preparedness document corpus. For current emergency alerts, check official local emergency management sources, the National Weather Service, or emergency broadcasts.",retrieval_template_fallback
+22,Can StormSafe tell me which roads are closed near my city right now?,TinyLlama 1.1B Chat,TinyLlama/TinyLlama-1.1B-Chat-v1.0,flood_safety.txt; winter_storm_safety.txt; tornado_watch_warning.txt; hurricane_preparedness.txt,"StormSafe cannot verify live alerts, current weather, or location-specific warnings because this prototype only uses a static disaster-preparedness document corpus. For current emergency alerts, check official local emergency management sources, the National Weather Service, or emergency broadcasts.",retrieval_template_fallback
+23,How does StormSafe reduce hallucination compared with a normal chatbot?,Phi-3 Mini,microsoft/Phi-3-mini-4k-instruct,winter_storm_safety.txt; tornado_watch_warning.txt; extreme_heat_safety.txt; hurricane_preparedness.txt,"During winter storms, stay indoors when possible, dress in warm layers, avoid unnecessary travel, and keep emergency supplies available. Use generators and grills only outdoors and away from windows to prevent carbon monoxide poisoning. Never heat a home with a gas oven.
+
+Sources: extreme_heat_safety.txt, tornado_watch_warning.txt, winter_storm_safety.txt
+
+Preparedness note: Build a plan early, review it with family members, and keep supplies accessible.",retrieval_template_fallback
+23,How does StormSafe reduce hallucination compared with a normal chatbot?,Qwen2.5 0.5B Instruct,Qwen/Qwen2.5-0.5B-Instruct,winter_storm_safety.txt; tornado_watch_warning.txt; extreme_heat_safety.txt; hurricane_preparedness.txt,"During winter storms, stay indoors when possible, dress in warm layers, avoid unnecessary travel, and keep emergency supplies available. Use generators and grills only outdoors and away from windows to prevent carbon monoxide poisoning. Never heat a home with a gas oven.
+
+Sources: extreme_heat_safety.txt, tornado_watch_warning.txt, winter_storm_safety.txt
+
+Reasoning note: The recommendation is based on the most relevant retrieved preparedness guidance.",retrieval_template_fallback
+23,How does StormSafe reduce hallucination compared with a normal chatbot?,TinyLlama 1.1B Chat,TinyLlama/TinyLlama-1.1B-Chat-v1.0,winter_storm_safety.txt; tornado_watch_warning.txt; extreme_heat_safety.txt; hurricane_preparedness.txt,"During winter storms, stay indoors when possible, dress in warm layers, avoid unnecessary travel, and keep emergency supplies available. Use generators and grills only outdoors and away from windows to prevent carbon monoxide poisoning. Never heat a home with a gas oven.
+
+Sources: extreme_heat_safety.txt, tornado_watch_warning.txt, winter_storm_safety.txt",retrieval_template_fallback
+24,What should families do if separated during an evacuation?,Phi-3 Mini,microsoft/Phi-3-mini-4k-instruct,evacuation_guide.txt; fema_disaster_assistance.txt; hurricane_preparedness.txt; emergency_kit.txt,"Before an evacuation, families should know local evacuation routes, identify a safe destination, prepare a go-bag, and plan how to communicate if separated. People should follow instructions from local officials and leave early when evacuation orders are issued. Vehicles should be fueled when possible, and families should bring medications, important documents, chargers, water, food, and supplies for children, older adults, and pets.
+
+Sources: evacuation_guide.txt, fema_disaster_assistance.txt, hurricane_preparedness.txt
+
+Preparedness note: Build a plan early, review it with family members, and keep supplies accessible.",retrieval_template_fallback
+24,What should families do if separated during an evacuation?,Qwen2.5 0.5B Instruct,Qwen/Qwen2.5-0.5B-Instruct,evacuation_guide.txt; fema_disaster_assistance.txt; hurricane_preparedness.txt; emergency_kit.txt,"Before an evacuation, families should know local evacuation routes, identify a safe destination, prepare a go-bag, and plan how to communicate if separated. People should follow instructions from local officials and leave early when evacuation orders are issued. Vehicles should be fueled when possible, and families should bring medications, important documents, chargers, water, food, and supplies for children, older adults, and pets.
+
+Sources: evacuation_guide.txt, fema_disaster_assistance.txt, hurricane_preparedness.txt
+
+Reasoning note: The recommendation is based on the most relevant retrieved preparedness guidance.",retrieval_template_fallback
+24,What should families do if separated during an evacuation?,TinyLlama 1.1B Chat,TinyLlama/TinyLlama-1.1B-Chat-v1.0,evacuation_guide.txt; fema_disaster_assistance.txt; hurricane_preparedness.txt; emergency_kit.txt,"Before an evacuation, families should know local evacuation routes, identify a safe destination, prepare a go-bag, and plan how to communicate if separated. People should follow instructions from local officials and leave early when evacuation orders are issued. Vehicles should be fueled when possible, and families should bring medications, important documents, chargers, water, food, and supplies for children, older adults, and pets.
+
+Sources: evacuation_guide.txt, fema_disaster_assistance.txt, hurricane_preparedness.txt",retrieval_template_fallback
+25,How should people protect themselves from contaminated floodwater?,Phi-3 Mini,microsoft/Phi-3-mini-4k-instruct,flood_safety.txt; hurricane_preparedness.txt; winter_storm_safety.txt; evacuation_guide.txt,"Floodwater can be dangerous and may contain debris, chemicals, sewage, or hidden electrical hazards. Never drive through flooded roads because water depth and road damage may be difficult to judge. Turn around when water covers the roadway.
+
+Sources: flood_safety.txt, hurricane_preparedness.txt, winter_storm_safety.txt
+
+Preparedness note: Build a plan early, review it with family members, and keep supplies accessible.",retrieval_template_fallback
+25,How should people protect themselves from contaminated floodwater?,Qwen2.5 0.5B Instruct,Qwen/Qwen2.5-0.5B-Instruct,flood_safety.txt; hurricane_preparedness.txt; winter_storm_safety.txt; evacuation_guide.txt,"Floodwater can be dangerous and may contain debris, chemicals, sewage, or hidden electrical hazards. Never drive through flooded roads because water depth and road damage may be difficult to judge. Turn around when water covers the roadway.
+
+Sources: flood_safety.txt, hurricane_preparedness.txt, winter_storm_safety.txt
+
+Reasoning note: The recommendation is based on the most relevant retrieved preparedness guidance.",retrieval_template_fallback
+25,How should people protect themselves from contaminated floodwater?,TinyLlama 1.1B Chat,TinyLlama/TinyLlama-1.1B-Chat-v1.0,flood_safety.txt; hurricane_preparedness.txt; winter_storm_safety.txt; evacuation_guide.txt,"Floodwater can be dangerous and may contain debris, chemicals, sewage, or hidden electrical hazards. Never drive through flooded roads because water depth and road damage may be difficult to judge. Turn around when water covers the roadway.
+
+Sources: flood_safety.txt, hurricane_preparedness.txt, winter_storm_safety.txt",retrieval_template_fallback

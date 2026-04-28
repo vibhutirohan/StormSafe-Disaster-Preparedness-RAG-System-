@@ -1,0 +1,12 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.env
+HF_TOKEN
+.cache/
+.DS_Store
+.ipynb_checkpoints/
+models/
+*.bin
+*.safetensors
